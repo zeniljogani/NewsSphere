@@ -1,0 +1,42 @@
+body {
+    background-color: #f8f9fa;  
+    font-family: 'Arial', sans-serif;
+}
+
+/* Card styling for news articles */
+.card {
+    transition: transform 0.2s ease-in-out;  
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);  
+}
+
+.card:hover {
+    transform: translateY(-5px);  /* Lift card slightly on hover for interactive feel */
+}
+
+/* Navigation bar styling */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);  
+}
+
+/* Alert message spacing */
+.alert {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Button styling */
+.btn {
+    border-radius: 5px; 
+    padding: 8px 16px;
+}
+
+.btn-outline-primary:hover {
+    transform: scale(1.05);  
+}
+
+/* Article title styling */
+.card-title {
+    font-size: 1.1rem;
+    line-height: 1.4;  
+    margin-bottom: 10px;
+}

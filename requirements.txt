@@ -1,0 +1,4 @@
+flask
+beautifulsoup4
+lxml
+mysql-connector-python
